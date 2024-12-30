@@ -1,0 +1,142 @@
+2025-08-06 21:39:38,722 - INFO - Starting CSV to Parquet conversion process
+2025-08-06 21:39:38,723 - INFO - Source directory: 07 Aug Exp
+2025-08-06 21:39:38,723 - INFO - Output directory: 07 Aug Exp Parquet
+2025-08-06 21:39:38,723 - INFO - Scanning for CSV files...
+2025-08-06 21:39:38,724 - INFO - Found 19 CSV files to convert
+2025-08-06 21:39:38,725 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400ce_min.csv
+2025-08-06 21:39:38,728 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400pe_min.csv
+2025-08-06 21:39:38,729 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500ce_min.csv
+2025-08-06 21:39:38,729 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500pe_min.csv
+2025-08-06 21:39:38,756 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:38,757 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:38,757 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:38,757 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:38,822 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500pe_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:38,822 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400pe_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:38,823 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400ce_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:38,823 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500ce_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:38,823 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty25augfut_min.csv
+2025-08-06 21:39:38,823 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty50_index_min.csv
+2025-08-06 21:39:38,824 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400ce_min.csv
+2025-08-06 21:39:38,824 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400pe_min.csv
+2025-08-06 21:39:38,828 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:38,829 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:38,835 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:38,835 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty50_index_min.parquet
+2025-08-06 21:39:38,836 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400pe_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:38,836 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400ce_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:38,837 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500ce_min.csv
+2025-08-06 21:39:38,837 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500pe_min.csv
+2025-08-06 21:39:38,841 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:38,841 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:38,844 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty25augfut_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:38,844 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty25augfut_min.csv
+2025-08-06 21:39:38,845 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500ce_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:38,845 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty50_index_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty50_index_min.parquet
+2025-08-06 21:39:38,845 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty50_index_min.csv
+2025-08-06 21:39:38,846 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\stks\ADANIENT_EQ.csv
+2025-08-06 21:39:38,846 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500pe_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:38,849 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\stks\ADANIGREEN_EQ.csv
+2025-08-06 21:39:38,849 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:38,852 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty50_index_min.parquet
+2025-08-06 21:39:38,856 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty25augfut_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:38,856 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty50_index_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty50_index_min.parquet
+2025-08-06 21:39:38,858 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\stks\DELHIVERY_EQ.csv
+2025-08-06 21:39:38,858 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24400CE.csv
+2025-08-06 21:39:38,868 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\stks\ADANIGREEN_EQ.parquet
+2025-08-06 21:39:38,869 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\stks\ADANIENT_EQ.parquet
+2025-08-06 21:39:38,874 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\stks\DELHIVERY_EQ.parquet
+2025-08-06 21:39:38,884 - INFO - Successfully converted: 07 Aug Exp\06 Aug\stks\ADANIENT_EQ.csv -> 07 Aug Exp Parquet\06 Aug\stks\ADANIENT_EQ.parquet
+2025-08-06 21:39:38,885 - INFO - Successfully converted: 07 Aug Exp\06 Aug\stks\ADANIGREEN_EQ.csv -> 07 Aug Exp Parquet\06 Aug\stks\ADANIGREEN_EQ.parquet
+2025-08-06 21:39:38,885 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24400PE.csv
+2025-08-06 21:39:38,885 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24500CE.csv
+2025-08-06 21:39:38,891 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24400CE.parquet
+2025-08-06 21:39:38,892 - INFO - Successfully converted: 07 Aug Exp\06 Aug\stks\DELHIVERY_EQ.csv -> 07 Aug Exp Parquet\06 Aug\stks\DELHIVERY_EQ.parquet
+2025-08-06 21:39:38,896 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24500PE.csv
+2025-08-06 21:39:38,917 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24400CE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24400CE.parquet
+2025-08-06 21:39:38,946 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24400PE.parquet
+2025-08-06 21:39:38,959 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24500CE.parquet
+2025-08-06 21:39:38,966 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24500PE.parquet
+2025-08-06 21:39:38,970 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24400PE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24400PE.parquet
+2025-08-06 21:39:38,983 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24500CE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24500CE.parquet
+2025-08-06 21:39:38,985 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24500PE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24500PE.parquet
+2025-08-06 21:39:38,986 - INFO - ==================================================
+2025-08-06 21:39:38,986 - INFO - CONVERSION SUMMARY
+2025-08-06 21:39:38,987 - INFO - ==================================================
+2025-08-06 21:39:38,987 - INFO - Total files processed: 19
+2025-08-06 21:39:38,987 - INFO - Successful conversions: 19
+2025-08-06 21:39:38,987 - INFO - Failed conversions: 0
+2025-08-06 21:39:38,987 - INFO - Total time: 0.26 seconds
+2025-08-06 21:39:38,987 - INFO - Average time per file: 0.01 seconds
+2025-08-06 21:39:38,988 - INFO - ==================================================
+2025-08-06 21:39:42,163 - INFO - Starting CSV to Parquet conversion process
+2025-08-06 21:39:42,164 - INFO - Source directory: 07 Aug Exp
+2025-08-06 21:39:42,164 - INFO - Output directory: 07 Aug Exp Parquet
+2025-08-06 21:39:42,164 - INFO - Scanning for CSV files...
+2025-08-06 21:39:42,165 - INFO - Found 19 CSV files to convert
+2025-08-06 21:39:42,166 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400ce_min.csv
+2025-08-06 21:39:42,166 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400pe_min.csv
+2025-08-06 21:39:42,166 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500ce_min.csv
+2025-08-06 21:39:42,167 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500pe_min.csv
+2025-08-06 21:39:42,183 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:42,185 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:42,186 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:42,186 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:42,210 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400ce_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:42,210 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty25augfut_min.csv
+2025-08-06 21:39:42,210 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500ce_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:42,211 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724500pe_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:42,211 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\5S\nse_nifty50_index_min.csv
+2025-08-06 21:39:42,211 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty2580724400pe_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:42,211 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400ce_min.csv
+2025-08-06 21:39:42,213 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400pe_min.csv
+2025-08-06 21:39:42,217 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:42,218 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:42,223 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:42,226 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\5S\nse_nifty50_index_min.parquet
+2025-08-06 21:39:42,227 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400ce_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400ce_min.parquet
+2025-08-06 21:39:42,228 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500ce_min.csv
+2025-08-06 21:39:42,228 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724400pe_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724400pe_min.parquet
+2025-08-06 21:39:42,230 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500pe_min.csv
+2025-08-06 21:39:42,232 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:42,234 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty25augfut_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:42,234 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty25augfut_min.csv
+2025-08-06 21:39:42,234 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:42,236 - INFO - Successfully converted: 07 Aug Exp\06 Aug\5S\nse_nifty50_index_min.csv -> 07 Aug Exp Parquet\06 Aug\5S\nse_nifty50_index_min.parquet
+2025-08-06 21:39:42,236 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\min_fno\nse_nifty50_index_min.csv
+2025-08-06 21:39:42,237 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500ce_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500ce_min.parquet
+2025-08-06 21:39:42,237 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\stks\ADANIENT_EQ.csv
+2025-08-06 21:39:42,237 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:42,239 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty2580724500pe_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty2580724500pe_min.parquet
+2025-08-06 21:39:42,240 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\stks\ADANIGREEN_EQ.csv
+2025-08-06 21:39:42,241 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty50_index_min.parquet
+2025-08-06 21:39:42,243 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty25augfut_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty25augfut_min.parquet
+2025-08-06 21:39:42,243 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\stks\DELHIVERY_EQ.csv
+2025-08-06 21:39:42,247 - INFO - Successfully converted: 07 Aug Exp\06 Aug\min_fno\nse_nifty50_index_min.csv -> 07 Aug Exp Parquet\06 Aug\min_fno\nse_nifty50_index_min.parquet
+2025-08-06 21:39:42,247 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24400CE.csv
+2025-08-06 21:39:42,254 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\stks\ADANIENT_EQ.parquet
+2025-08-06 21:39:42,259 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\stks\ADANIGREEN_EQ.parquet
+2025-08-06 21:39:42,262 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\stks\DELHIVERY_EQ.parquet
+2025-08-06 21:39:42,270 - INFO - Successfully converted: 07 Aug Exp\06 Aug\stks\ADANIENT_EQ.csv -> 07 Aug Exp Parquet\06 Aug\stks\ADANIENT_EQ.parquet
+2025-08-06 21:39:42,271 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24400PE.csv
+2025-08-06 21:39:42,275 - INFO - Successfully converted: 07 Aug Exp\06 Aug\stks\ADANIGREEN_EQ.csv -> 07 Aug Exp Parquet\06 Aug\stks\ADANIGREEN_EQ.parquet
+2025-08-06 21:39:42,275 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24500CE.csv
+2025-08-06 21:39:42,277 - INFO - Successfully converted: 07 Aug Exp\06 Aug\stks\DELHIVERY_EQ.csv -> 07 Aug Exp Parquet\06 Aug\stks\DELHIVERY_EQ.parquet
+2025-08-06 21:39:42,278 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24400CE.parquet
+2025-08-06 21:39:42,278 - INFO - Reading CSV file: 07 Aug Exp\06 Aug\tick_fno\24500PE.csv
+2025-08-06 21:39:42,297 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24400CE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24400CE.parquet
+2025-08-06 21:39:42,305 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24400PE.parquet
+2025-08-06 21:39:42,331 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24500CE.parquet
+2025-08-06 21:39:42,337 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24400PE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24400PE.parquet
+2025-08-06 21:39:42,339 - INFO - Converting to Parquet: 07 Aug Exp Parquet\06 Aug\tick_fno\24500PE.parquet
+2025-08-06 21:39:42,353 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24500CE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24500CE.parquet
+2025-08-06 21:39:42,357 - INFO - Successfully converted: 07 Aug Exp\06 Aug\tick_fno\24500PE.csv -> 07 Aug Exp Parquet\06 Aug\tick_fno\24500PE.parquet
+2025-08-06 21:39:42,359 - INFO - ==================================================
+2025-08-06 21:39:42,359 - INFO - CONVERSION SUMMARY
+2025-08-06 21:39:42,359 - INFO - ==================================================
+2025-08-06 21:39:42,359 - INFO - Total files processed: 19
+2025-08-06 21:39:42,359 - INFO - Successful conversions: 19
+2025-08-06 21:39:42,359 - INFO - Failed conversions: 0
+2025-08-06 21:39:42,359 - INFO - Total time: 0.19 seconds
+2025-08-06 21:39:42,360 - INFO - Average time per file: 0.01 seconds
+2025-08-06 21:39:42,360 - INFO - ==================================================
